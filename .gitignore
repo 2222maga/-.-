@@ -1,0 +1,15 @@
+# База данных и логи
+database.db
+app.log
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Виртуальное окружение 
+venv/
+env/
+
+# Настройки IDE
+.vscode/
+.idea/

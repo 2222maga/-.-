@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<h2> Личный кабинет</h2>
+<p>Добро пожаловать, <strong>{{ user }}</strong>!</p>
+
+<div style="background: #f5f5f5; padding: 20px; border-radius: 15px;">
+    <h3>Ваши данные</h3>
+    <p><strong>Имя пользователя:</strong> {{ user }}</p>
+    <p><strong>Дата регистрации:</strong> сохранена в базе данных</p>
+</div>
+
+<div style="margin-top: 20px;">
+    <a href="/change-password" class="btn"> Сменить пароль</a>
+    <a href="/logout" class="btn" style="background: #666;"> Выйти</a>
+</div>
+
+<div style="margin-top: 30px;">
+    <h3> Ваша активность</h3>
+    <ul>
+        <li> Вы можете оставлять отзывы кузнецам через форму на странице "Кузнецы"</li>
+        <li> Рекомендуйте друзьям наш сайт!</li>
+    </ul>
+</div>
+{% endblock %}

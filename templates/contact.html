@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 class="harbuk-title"> Наши мастера-кузнецы </h2>
+
+<div style="text-align: center;">
+    <div class="master-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3177/3177440.png" alt="Магомед">
+        <h3>Магомед Расулов</h3>
+        <p> Народный мастер Дагестана<br> Стаж: 35 лет<br> Специализация: харбукские ножи</p>
+        <p class="phone"> +7 928 123-45-67</p>
+        <button class="btn" onclick="alert('Магомед: Приезжайте в гости!')">Связаться</button>
+    </div>
+
+    <div class="master-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3177/3177440.png" alt="Ахмед">
+        <h3>Ахмед Гаджиев</h3>
+        <p> Потомственный кузнец<br> Стаж: 50 лет<br> Специализация: кинжалы и шашки</p>
+        <p class="phone"> +7 988 987-65-43</p>
+        <button class="btn" onclick="alert('Ахмед: Приходите на экскурсию в музей!')">Связаться</button>
+    </div>
+
+    <div class="master-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3177/3177440.png" alt="Салман">
+        <h3>Салман Умаров</h3>
+        <p> Мастер-оружейник<br> Стаж: 25 лет<br> Специализация: старинное оружие</p>
+        <p class="phone"> +7 963 555-88-22</p>
+        <button class="btn" onclick="alert('Салман: Жду вас в мастерской!')">Связаться</button>
+    </div>
+
+    <div class="master-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3177/3177440.png" alt="Уста Гасан">
+        <h3>Уста Гасан</h3>
+        <p> Хранитель традиций<br> Стаж: 60 лет<br> Специализация: серебряная инкрустация</p>
+        <p class="phone"> +7 928 777-88-99</p>
+        <button class="btn" onclick="alert('Уста Гасан: Добро пожаловать в Харбук!')">Связаться</button>
+    </div>
+</div>
+
+<h3 style="margin-top: 40px;"> Отправить сообщение кузнецам (API)</h3>
+<form id="apiForm" style="background: #f5f5f5; padding: 20px; border-radius: 15px;">
+    <input type="text" id="name" placeholder="Ваше имя" required style="width: 95%; padding: 10px; margin: 10px 0; border-radius: 8px; border: 1px solid #ccc;">
+    <textarea id="text" placeholder="Ваше сообщение кузнецам" required style="width: 95%; padding: 10px; margin: 10px 0; border-radius: 8px; border: 1px solid #ccc;"></textarea>
+    <button type="submit" class="btn"> Отправить сообщение</button>
+</form>
+<p id="apiResult" style="margin-top: 15px;"></p>
+
+<script>
+document.getElementById('apiForm').onsubmit = async (e) => {
+    e.preventDefault();
+    let res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({name: name.value, text: text.value})
+    });
+    let data = await res.json();
+    apiResult.innerText = data.msg || data.error;
+    apiForm.reset();
+};
+</script>
+{% endblock %}

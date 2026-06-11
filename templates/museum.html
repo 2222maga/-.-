@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2 class="harbuk-title"> Музей оружейной славы Харбука </h2>
+
+<p style="text-align: center; font-size: 1.2rem;">Добро пожаловать в музей, где оживает история кавказского оружия!</p>
+
+<div style="background: #f5f5f5; border-radius: 20px; padding: 20px; margin: 30px 0; display: flex; flex-wrap: wrap; gap: 20px; align-items: center;">
+    <img src="{{ url_for('static', filename='images/museum1.jpg') }}" alt="Кинжал Азарби" style="width: 300px; height: 250px; object-fit: cover; border-radius: 15px; border: 3px solid #ffd700;">
+    <div style="flex: 1;">
+        <h3 style="color: #1b5e20;"> Кинжал «Азарби»</h3>
+        <p><strong> Период:</strong> 1832 год, Кавказская война</p>
+        <p><strong> Мастер:</strong> Уста Азарби из Харбука</p>
+        <p><strong> История:</strong> Этот кинжал был подарен имаму Шамилю за храбрость. Клинок из булатной стали, рукоять из слоновой кости с серебряной насечкой. Символ мужества и чести горцев.</p>
+        <p><strong> Место находки:</strong> В горах Дагестана, 1892 год</p>
+    </div>
+</div>
+
+<div style="background: #f5f5f5; border-radius: 20px; padding: 20px; margin: 30px 0; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; flex-direction: row-reverse;">
+    <img src="{{ url_for('static', filename='images/museum2.jpg') }}" alt="Кремнёвое ружьё" style="width: 300px; height: 250px; object-fit: cover; border-radius: 15px; border: 3px solid #1565c0;">
+    <div style="flex: 1;">
+        <h3 style="color: #1565c0;"> Кремнёвое ружьё (XVIII в)</h3>
+        <p><strong> Период:</strong> 1765 год, Персидская работа</p>
+        <p><strong> Мастер:</strong> Персидские оружейники, привезено в Дагестан</p>
+        <p><strong> История:</strong> Огнестрельное оружие, которое использовалось в битвах с персидскими и турецкими войсками. Длина ствола — 110 см, калибр — 18 мм. Сохранилась оригинальная насечка.</p>
+        <p><strong> Особенность:</strong> Ложа украшена перламутром и серебром</p>
+    </div>
+</div>
+
+<div style="background: #f5f5f5; border-radius: 20px; padding: 20px; margin: 30px 0; display: flex; flex-wrap: wrap; gap: 20px; align-items: center;">
+    <img src="{{ url_for('static', filename='images/museum3.jpg') }}" alt="Шашка казачья" style="width: 300px; height: 250px; object-fit: cover; border-radius: 15px; border: 3px solid #c62828;">
+    <div style="flex: 1;">
+        <h3 style="color: #c62828;"> Шашка казачья (XIX в)</h3>
+        <p><strong> Период:</strong> 1850-1870 годы</p>
+        <p><strong> Мастер:</strong> Терские казаки, харбукская отделка</p>
+        <p><strong> История:</strong> Шашкой владел есаул Терского казачьего войска. Клинок с елманью, эфес украшен дагестанским серебром. Участвовала в битвах Кавказской войны.</p>
+        <p><strong> Состояние:</strong> Отличное, боевое, следы использования</p>
+    </div>
+</div>
+
+<div style="background: #f5f5f5; border-radius: 20px; padding: 20px; margin: 30px 0; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; flex-direction: row-reverse;">
+    <img src="{{ url_for('static', filename='images/museum4.jpg') }}" alt="Кольчуга" style="width: 300px; height: 250px; object-fit: cover; border-radius: 15px; border: 3px solid #ffd700;">
+    <div style="flex: 1;">
+        <h3 style="color: #1b5e20;"> Кольчуга воина (XVI в)</h3>
+        <p><strong> Период:</strong> 1580-1600 годы</p>
+        <p><strong> Мастер:</strong> Горские кузнецы Дагестана</p>
+        <p><strong> История:</strong> Кольчуга весом 12 кг, состоит из 15 тысяч колец. Защищала воина от стрел и холодного оружия. Найдена в руинах старой крепости в горах.</p>
+        <p><strong> Редкость:</strong> Сохранилась на 85%</p>
+    </div>
+</div>
+
+<div style="background: #f5f5f5; border-radius: 20px; padding: 20px; margin: 30px 0; display: flex; flex-wrap: wrap; gap: 20px; align-items: center;">
+    <img src="{{ url_for('static', filename='images/museum5.jpg') }}" alt="Пистоль Кубачи" style="width: 300px; height: 250px; object-fit: cover; border-radius: 15px; border: 3px solid #1565c0;">
+    <div style="flex: 1;">
+        <h3 style="color: #1565c0;"> Пистоль «Кубачи» (XVIII в)</h3>
+        <p><strong> Период:</strong> 1780-1790 годы</p>
+        <p><strong> Мастер:</strong> Уста Гасан из Кубачей</p>
+        <p><strong> История:</strong> Огнестрельный пистолет с инкрустацией серебром и костью. Был преподнесён в дар русскому генералу за перемирие. Один из лучших образцов кавказского оружейного искусства.</p>
+        <p><strong> Техника:</strong> Золотая и серебряная насечка, резьба по кости</p>
+    </div>
+</div>
+
+<div style="background: #f5f5f5; border-radius: 20px; padding: 20px; margin: 30px 0; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; flex-direction: row-reverse;">
+    <img src="{{ url_for('static', filename='images/museum6.jpg') }}" alt="Кинжал харбукский" style="width: 300px; height: 250px; object-fit: cover; border-radius: 15px; border: 3px solid #c62828;">
+    <div style="flex: 1;">
+        <h3 style="color: #c62828;"> Харбукский нож (современный)</h3>
+        <p><strong> Период:</strong> 2020 год</p>
+        <p><strong> Мастер:</strong> Магомед Расулов</p>
+        <p><strong> История:</strong> Современная работа народного мастера Дагестана. Клинок из дамасской стали, рукоять — кавказский орех. Продолжение древних традиций харбукских кузнецов.</p>
+        <p><strong> Экспонат:</strong> Передан в музей в 2022 году</p>
+    </div>
+</div>
+
+<p style="margin-top: 30px; text-align: center;">
+     <strong>Адрес музея:</strong> с. Харбук, ул. Оружейная, 5 |  +7 928 123-45-67<br>
+     <strong>Часы работы:</strong> Вт-Вс с 10:00 до 18:00<br>
+     <strong>Билеты:</strong> Взрослый — 200₽, Детский — 100₽, Экскурсия — 500₽
+</p>
+{% endblock %}

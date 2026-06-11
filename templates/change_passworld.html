@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+<h2> Смена пароля</h2>
+<form method="post" style="max-width: 400px;">
+    <div style="margin-bottom: 15px;">
+        <label>Текущий пароль:</label><br>
+        <input type="password" name="old_password" required style="width: 100%; padding: 8px; border-radius: 8px; border: 1px solid #ccc;">
+    </div>
+    <div style="margin-bottom: 15px;">
+        <label>Новый пароль:</label><br>
+        <input type="password" name="new_password" required style="width: 100%; padding: 8px; border-radius: 8px; border: 1px solid #ccc;">
+    </div>
+    <div style="margin-bottom: 15px;">
+        <label>Подтвердите новый пароль:</label><br>
+        <input type="password" name="confirm_password" required style="width: 100%; padding: 8px; border-radius: 8px; border: 1px solid #ccc;">
+    </div>
+    <button type="submit" class="btn">Сохранить</button>
+    <a href="/profile" style="margin-left: 15px;">← Вернуться в профиль</a>
+</form>
+{% endblock %}

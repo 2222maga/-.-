@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Харбукские ножи | Традиционное оружие Дагестана</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+    <div style="display: flex; align-items: center; justify-content: center; gap: 15px;">
+        <img src="{{ url_for('static', filename='images/gerb.png') }}" alt="Герб Дагестана" style="height: 60px;">
+        <div>
+            <h1 style="margin: 0;"> Харбукские ножи и оружие</h1>
+            <p style="margin: 0; font-size: 14px;">Кузнечная столица Дагестана</p>
+        </div>
+    </div>
+    <nav>
+        <a href="/">Главная</a>
+        <a href="/knives">Ножи и оружие</a>
+        <a href="/museum">Музей</a>
+        <a href="/contact">Кузнецы</a>
+        <a href="/villages"> Сёла соседи</a>
+        {% if user %}
+            <span> {{ user }}</span>
+            <a href="/logout">Выйти</a>
+        {% else %}
+            <a href="/login">Вход</a>
+            <a href="/register">Регистрация</a>
+        {% endif %}
+    </nav>
+</header>
+<div class="container">
+    {% with messages = get_flashed_messages(with_categories=true) %}
+        {% for category, msg in messages %}
+            <div class="flash {{ category }}">{{ msg }}</div>
+        {% endfor %}
+    {% endwith %}
+    {% block content %}{% endblock %}
+</div>
+<footer>
+    <p> Село Харбук, Дагестан | Традиции кузнечного дела c XVII века |  +7 922 656-78-90</p>
+    <p>🇷🇺 Флаг Дагестана — символ единства и мастерства 🇷🇺</p>
+</footer>
+</body>
+</html>

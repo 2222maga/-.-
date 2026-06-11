@@ -1,0 +1,118 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2 class="harbuk-title" style="text-align: center;"> НАШИ ИЗДЕЛИЯ </h2>
+<p style="text-align: center; margin-bottom: 30px;">Каждый нож, кинжал и шашка — ручная работа дагестанских мастеров</p>
+
+<!-- ===НОЖИ И КИНЖАЛЫ=== -->
+<h3 style="color: #1b5e20; border-left: 5px solid #1b5e20; padding-left: 15px;"> Ножи и кинжалы</h3>
+<div style="display: flex; flex-wrap: wrap; justify-content: center;">
+
+    <!--Харбукский нож-->
+    <div class="product-card">
+        <img src="{{ url_for('static', filename='images/knife1.jpg') }}" alt="Харбукский нож" style="width: 100%; height: 180px; object-fit: cover; border-radius: 10px;">
+        <h3> Харбукский нож «Кавказ»</h3>
+        <p><strong> Мастер:</strong> Магомед Расулов</p>
+        <p><strong> Цена:</strong> <span style="color: #c62828; font-size: 1.3rem;">4 500 ₽</span></p>
+        <p><strong> Описание:</strong> Клинок из булата, рукоять из кавказского ореха. Идеальный баланс и острота.</p>
+        <button class="btn" onclick="alert('Магомед Расулов: +7 928 123-45-67')"> Заказать</button>
+    </div>
+
+    <!--Кинжал Базлай-->
+    <div class="product-card">
+        <img src="{{ url_for('static', filename='images/knife2.jpg') }}" alt="Кинжал Базлай" style="width: 100%; height: 180px; object-fit: cover; border-radius: 10px;">
+        <h3> Кинжал «Базлай»</h3>
+        <p><strong> Мастер:</strong> Ахмед Гаджиев</p>
+        <p><strong> Цена:</strong> <span style="color: #c62828; font-size: 1.3rem;">12 000 ₽</span></p>
+        <p><strong> Описание:</strong> Дамасская сталь, серебряная инкрустация. Подарочный вариант.</p>
+        <button class="btn" onclick="alert('Ахмед Гаджиев: +7 988 987-65-43')"> Заказать</button>
+    </div>
+
+    <!--Шашка казачья-->
+    <div class="product-card">
+        <img src="{{ url_for('static', filename='images/knife3.jpg') }}" alt="Шашка казачья" style="width: 100%; height: 180px; object-fit: cover; border-radius: 10px;">
+        <h3> Шашка казачья</h3>
+        <p><strong> Мастер:</strong> Салман Умаров</p>
+        <p><strong> Цена:</strong> <span style="color: #c62828; font-size: 1.3rem;">18 000 ₽</span></p>
+        <p><strong> Описание:</strong> Клинок с елманью, ножны деревянные, кожаная оплётка.</p>
+        <button class="btn" onclick="alert('Салман Умаров: +7 963 555-88-22')"> Заказать</button>
+    </div>
+</div>
+
+<!--===ПРИМЕРЫ ЛУЧШИХ РАБОТ МАСТЕРОВ===-->
+<h3 style="color: #c62828; border-left: 5px solid #c62828; padding-left: 15px; margin-top: 40px;"> ЭКСКЛЮЗИВНЫЕ РАБОТЫ МАСТЕРОВ</h3>
+<div style="display: flex; flex-wrap: wrap; justify-content: center;">
+
+    <!-- Работа 1 -->
+    <div class="product-card" style="background: linear-gradient(135deg, #fff, #fffbe6);">
+        <h3> Кинжал «Победитель»</h3>
+        <p><strong>Мастер:</strong> Магомед Расулов</p>
+        <p><strong> Цена:</strong> <span style="color: #c62828; font-size: 1.3rem;">45 000 ₽</span></p>
+        <p><strong> Описание:</strong> Дамасская сталь, рукоять из моржовой кости, серебряная инкрустация. Работа заняла 3 месяца.</p>
+        <p><strong> Редкость:</strong> Уникальный экземпляр, только под заказ</p>
+        <button class="btn" onclick="alert('Цена договорная. Свяжитесь с мастером: +7 928 123-45-67')"> Обсудить заказ</button>
+    </div>
+
+    <!--Работа 2-->
+    <div class="product-card" style="background: linear-gradient(135deg, #fff, #fffbe6);">
+        <h3> Кинжал «Золотой орёл»</h3>
+        <p><strong>Мастер:</strong> Ахмед Гаджиев</p>
+        <p><strong> Цена:</strong> <span style="color: #c62828; font-size: 1.3rem;">78 000 ₽</span></p>
+        <p><strong> Описание:</strong> Булат, золотая насечка, рукоять из чёрного дерева. Подарочный кинжал премиум-класса.</p>
+        <p><strong> Награда:</strong> 1 место на выставке «Оружие Кавказа 2023»</p>
+        <button class="btn" onclick="alert('Эксклюзив! Свяжитесь с мастером: +7 988 987-65-43')"> Узнать подробности</button>
+    </div>
+   
+    <!--Работа 3-->
+    <div class="product-card" style="background: linear-gradient(135deg, #fff, #fffbe6);">
+        <h3> Шашка «Терская»</h3>
+        <p><strong>Мастер:</strong> Салман Умаров</p>
+        <p><strong> Цена:</strong> <span style="color: #c62828; font-size: 1.3rem;">55 000 ₽</span></p>
+        <p><strong> Описание:</strong> Клинок из дамаска, эфес с серебряным покрытием, ножны инкрустированы.</p>
+        <p><strong> Особенность:</strong> Боевая рубка, отличный баланс</p>
+        <button class="btn" onclick="alert('Мастер: +7 963 555-88-22. Могу показать видео работы')"> Связь с мастером</button>
+    </div>
+   
+    <!--Работа 4-->
+    <div class="product-card" style="background: linear-gradient(135deg, #fff, #fffbe6);">
+        <h3> Нож «Охотничий»</h3>
+        <p><strong>Мастер:</strong> Магомед Расулов</p>
+        <p><strong> Цена:</strong> <span style="color: #c62828; font-size: 1.3rem;">8 500 ₽</span></p>
+        <p><strong> Описание:</strong> Компактный нож для охоты и рыбалки. Сталь 65X13, рукоять из берёсты.</p>
+        <p><strong> Хит продаж 2024</strong></p>
+        <button class="btn" onclick="alert('Магомед: +7 928 123-45-67. Отправка по всей России')"> Заказать</button>
+    </div>
+</div>
+
+<!-- ===ОГНЕСТРЕЛЬНОЕ ОРУЖИЕ=== -->
+<h3 style="color: #1565c0; border-left: 5px solid #1565c0; padding-left: 15px; margin-top: 40px;"> Раритетное огнестрельное оружие</h3>
+<div style="display: flex; flex-wrap: wrap; justify-content: center;">
+   
+    <div class="product-card">
+        <img src="{{ url_for('static', filename='images/gun1.jpg') }}" alt="Ружьё кремнёвое" style="width: 100%; height: 180px; object-fit: cover; border-radius: 10px;">
+        <h3> Ружьё кремнёвое</h3>
+        <p><strong> Владелец:</strong> Раритетный фонд</p>
+        <p><strong> Цена:</strong> <span style="color: #c62828; font-size: 1.3rem;">55 000 ₽</span></p>
+        <p><strong> Описание:</strong> Французское, боевое, состояние отличное. XVIII век.</p>
+        <button class="btn" onclick="alert('Экспонат музея. Посмотреть можно в Харбуке')"> В музей</button>
+    </div>
+   
+    <div class="product-card">
+        <img src="{{ url_for('static', filename='images/pistol1.jpg') }}" alt="Пистоль Кубачи" style="width: 100%; height: 180px; object-fit: cover; border-radius: 10px;">
+        <h3> Пистоль «Кубачи»</h3>
+        <p><strong> Мастер:</strong> Уста Гасан</p>
+        <p><strong> Цена:</strong> <span style="color: #c62828; font-size: 1.3rem;">32 000 ₽</span></p>
+        <p><strong> Описание:</strong> Огнестрельное, инкрустировано костью.</p>
+        <button class="btn" onclick="alert('Экспонат музея. Можно увидеть в экспозиции')"> В музей</button>
+    </div>
+</div>
+
+<!--ИТОГОВАЯ СУММА ПРИМЕРОВ-->
+<div style="background: #1b5e20; color: white; padding: 20px; border-radius: 15px; margin-top: 40px; text-align: center;">
+    <h3> Стоимость эксклюзивных работ мастеров</h3>
+    <p>Кинжал «Победитель» — 45 000 ₽ | Кинжал «Золотой орёл» — 78 000 ₽ | Шашка «Терская» — 55 000 ₽</p>
+    <p style="margin-top: 10px;"> <strong>Индивидуальные заказы</strong> — цена обсуждается с мастером лично</p>
+    <p> Звоните или пишите мастерам напрямую — они ответят на все вопросы!</p>
+</div>
+
+{% endblock %}
